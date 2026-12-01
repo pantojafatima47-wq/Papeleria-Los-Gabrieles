@@ -1,0 +1,372 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciber Papelería Los Gabrieles</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="encabezado">
+
+        <img src="logo los gabrieles" alt="Logo Los Gabrieles">
+
+        <h1>CIBER PAPELERÍA LOS GABRIELES</h1>
+
+        <p>¡Todo lo que necesitas en un solo lugar!</p>
+
+    </header>
+
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <nav class="menu">
+
+        <button onclick="mostrarSeccion('inicio')">Inicio</button>
+
+        <button onclick="mostrarSeccion('catalogo')">Catálogo</button>
+
+        <button onclick="mostrarSeccion('servicios')">Servicios</button>
+
+        <button onclick="mostrarSeccion('imprenta')">Imprenta</button>
+
+        <button onclick="mostrarSeccion('resenas')">Reseñas</button>
+
+    </nav>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        <!-- INICIO -->
+        <section id="inicio" class="seccion activa">
+
+            <h2>¡Bienvenido a Los Gabrieles!</h2>
+
+            <p>
+                Encuentra artículos escolares, materiales de oficina,
+                manualidades y servicios de impresión.
+            </p>
+
+            <h2>Promociones</h2>
+
+            <div class="promocion">
+                <h3>¡Conoce nuestras ofertas!</h3>
+                <p>Tenemos productos y promociones para ti.</p>
+            </div>
+
+            <h2>Nuestras sucursales</h2>
+
+            <div class="informacion">
+                <h3>Sucursal 1, HIDALGO</h3>
+                <p>Dirección: Papeleria Los Gabrieles Sucursal Hidalgo
+Blvd. Miguel Hidalgo 1320, Miguel Hidalgo Amp, 25096 Saltillo, Coah.
+			<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3604.614372437007!2d-100.98382582490315!3d25.384237624100052!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x86887379449a5449%3A0x333b9851957f157e!2sPapeleria%20Los%20Gabrieles%20Sucursal%20Hidalgo!5e0!3m2!1ses-419!2smx!4v1796146410603!5m2!1ses-419!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></p>
+
+
+
+                <h3>Sucursal 2, LA WEB</h3>
+                <p>Dirección: Oscar Vélez 379, U.H. 26 de Marzo, 25070 Saltillo, Coah.		<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3604.432680789812!2d-101.01222920321042!3d25.390323400000018!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8688737a1aadd377%3A0xa960f137b9116a7c!2sPAPELERIA%20LOS%20GABRIELES%20SUCURSAL%2026%20DE%20MARZO!5e0!3m2!1ses-419!2smx!4v1796146547849!5m2!1ses-419!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></p>
+            </div>
+
+            <h2>Contáctanos</h2>
+
+            <p>Teléfono: HIDALGO: 8444558827 |
+		LA WEB: 8444444926</p>
+		<p>Correo electronico: HIDALGO: losgabrieleshidalgopapeleria@gmail.com	|							LA WEB:ciberlaweb </p>
+
+
+
+        </section>
+
+
+        <!-- CATÁLOGO -->
+        <section id="catalogo" class="seccion">
+
+            <h2>Nuestro catálogo</h2>
+
+            <p>Encuentra todo lo que necesitas.</p>
+
+            <input
+                type="text"
+                id="buscador"
+                placeholder="Buscar un producto..."
+            >
+
+            <div class="categorias">
+
+                <button onclick="filtrarCategoria('todos')">
+                    Todos
+                </button>
+
+                <button onclick="filtrarCategoria('escolares')">
+                    Escolares
+                </button>
+
+                <button onclick="filtrarCategoria('oficina')">
+                    Oficina
+                </button>
+
+                <button onclick="filtrarCategoria('manualidades')">
+                    Manualidades
+                </button>
+
+                <button onclick="filtrarCategoria('novedades')">
+                    Novedades
+                </button>
+
+            </div>
+
+            <div id="lista-productos" class="productos">
+
+                <!-- Aquí aparecerán los productos -->
+
+            </div>
+
+        </section>
+
+
+        <!-- SERVICIOS -->
+        <section id="servicios" class="seccion">
+
+            <h2>Nuestros servicios</h2>
+
+            <ul>
+                <li>Copias</li>
+                <li>Impresiones</li>
+                <li>Escaneos</li>
+                <li>Trámite e impresión de CURP</li>
+            </ul>
+
+        </section>
+
+
+        <!-- IMPRENTA -->
+      
+<section id="imprenta" class="seccion">
+
+    <h2>Servicios de impresión</h2>
+    <p class="intro-imprenta">
+        ¡Encuentra el tipo de impresión que necesitas!
+        Presiona una categoría para conocer sus opciones y precios.
+    </p>
+
+    <div class="categorias-imprenta">
+
+        <!-- OPALINAS -->
+        <details class="categoria-imprenta">
+            <!-- OPALINAS -->
+<details class="categoria-imprenta">
+    <summary>📄 Opalinas</summary>
+
+    <div class="opciones-imprenta">
+
+        <div class="opcion">
+            <h3>Opalina delgada</h3>
+
+            <div class="precios-impresion">
+                <div>
+                    <p>Blanco y negro</p>
+                    <span class="precio">$3.00</span>
+                </div>
+                <div>
+                    <p>A color</p>
+                    <span class="precio">$10.00</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="opcion">
+            <h3>Opalina gruesa</h3>
+
+            <div class="precios-impresion">
+                <div>
+                    <p>Blanco y negro</p>
+                    <span class="precio">$4.00</span>
+                </div>
+                <div>
+                    <p>A color</p>
+                    <span class="precio">$11.00</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</details>
+
+
+        <!-- TABLOIDES -->
+        <details class="categoria-imprenta">
+            <summary>📑 Tabloides</summary>
+
+            <div class="opciones-imprenta">
+                <div class="opcion">
+                    <h3>Tabloide</h3>
+                    <p>Impresión en tamaño tabloide.</p>
+                    <span class="precio">$14.00</span>
+                </div>
+
+                <div class="opcion">
+                    <h3>Tabloide adhesivo</h3>
+                    <p>Impresión en tabloide adhesivo.</p>
+                    <span class="precio">$17.00</span>
+                </div>
+            </div>
+        </details>
+
+
+        <!-- IMPRESIONES -->
+<details class="categoria-imprenta">
+    <summary>🖨️ Impresiones</summary>
+
+    <div class="opciones-imprenta">
+
+        <div class="opcion">
+            <h3>Blanco y negro</h3>
+            <p>Impresión de documentos en blanco y negro.</p>
+
+            <div class="precios-impresion">
+                <div>
+                    <p>Precio normal</p>
+                    <span class="precio">$1.00</span>
+                </div>
+
+                <div>
+                    <p>Mayoreo (desde 100 copias)</p>
+<span class="precio">$0.70</span>
+                    
+                </div>
+            </div>
+        </div>
+
+        <div class="opcion">
+            <h3>Impresión a color</h3>
+            <p>Impresión de documentos e imágenes a color.</p>
+
+            <div class="precios-impresion">
+                <div>
+                    <p>Precio normal</p>
+                    <span class="precio">$8.00</span>
+                </div>
+
+                <div>
+                    <p>Mayoreo (desde 100 copias)</p>
+<span class="precio">$6.00</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</details>
+
+                </div>
+            </div>
+        </details>
+
+
+        <!-- MATERIALES ESPECIALES -->
+        <details class="categoria-imprenta">
+            <!-- MATERIALES ESPECIALES -->
+<details class="categoria-imprenta">
+    <summary>✨ Materiales especiales</summary>
+
+    <div class="opciones-imprenta">
+
+        <div class="opcion">
+            <h3>Hoja adhesiva</h3>
+
+            <div class="precios-impresion">
+                <div>
+                    <p>Blanco y negro</p>
+                    <span class="precio">$14.00</span>
+                </div>
+                <div>
+                    <p>A color</p>
+                    <span class="precio">$0.00</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="opcion">
+            <h3>Acetato</h3>
+            <p>Impresión sobre acetato.</p>
+            <span class="precio">$.00</span>
+        </div>
+
+    </div>
+</details>
+
+
+        <!-- FORMATOS -->
+        <details class="categoria-imprenta">
+           <!-- OTROS FORMATOS -->
+<details class="categoria-imprenta">
+    <summary>📃 Otros formatos</summary>
+
+    <div class="opciones-imprenta">
+
+        <div class="opcion">
+            <h3>Doble carta</h3>
+
+            <div class="precios-impresion">
+                <div>
+                    <p>Blanco y negro</p>
+                    <span class="precio">$.00</span>
+                </div>
+                <div>
+                    <p>A color</p>
+                    <span class="precio">$.00</span>
+                </div>
+            </div>
+        </div>
+		 <div class="opcion">
+            <h3>Hoja Oficio/ Legal</h3>
+
+            <div class="precios-impresion">
+                <div>
+                    <p>Blanco y negro</p>
+                    <span class="precio">$10.00</span>
+                </div>
+                <div>
+                    <p>A color</p>
+                    <span class="precio">$2.00</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</details>
+
+</section></section>
+
+
+
+        <!-- RESEÑAS -->
+        <section id="resenas" class="seccion">
+
+            <h2>Opiniones de nuestros clientes</h2>
+
+            <p>¡Tu opinión es importante para nosotros!</p>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+
+        <p>© 2026  Papelería Los Gabrieles</p>
+
+        <p>¡Gracias por tu preferencia!</p>
+
+    </footer>
+
+
+    <script src="funciones.js"></script>
+
+</body>
+</html>
